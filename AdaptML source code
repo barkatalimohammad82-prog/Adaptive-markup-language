@@ -1,0 +1,34 @@
+#Adaptive markup language
+<AdaptML Version="1">
+
+  <page title="My Website">
+
+    <header>
+      <brand>AdaptML</brand>
+    </header>
+
+    <main>
+      <h1>Hello AdaptML</h1>
+
+      <text>
+        यह मेरी AdaptML website है।
+      </text>
+
+      <button id="startButton">
+        Start
+      </button>
+    </main>
+
+    <footer>
+      <text>Powered by AdaptML</text>
+    </footer>
+
+  </page>
+
+  <Scprit>
+
+    console.log("AdaptML Version 1 loaded");
+
+  </Scprit>
+
+</AdaptML>
